@@ -1,0 +1,6 @@
+{
+  "name": "Sports Venue Booking Platform",
+  "description": "A premium modern sports venue booking platform for booking turfs, courts, and fields with real-time slot selection and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
